@@ -1,29 +1,58 @@
 ### Actions resulting from meeting on 05/04/16
 
 1. Weighting the model to account for different sizes of datasets - **Done**
-    - (data - model)^2 / N
     - Where N is the number of data points in a specific dataset.
+
+        > `(data - model)^2 / N`
 
 2. Use estimates from KAIS2012 to specify the number of PLHIV who are diagnosed - **Done**
     - According to KAIS2012, 46.9% of PLHIV were aware of their serostatus in 2012.
     - Extrapolated this value to all other years (red weight), while KAIS2012 data point is green.
+    - Unfortunately, this throws up an error that now our estimates of PLHIV in Care are _HIGHER_ than PLHIV Diagnosed in 2010 and all years prior to 2015.
+        - Handling this by leaving it in, and allowing the model to find a best way through this, as the model is structurally constrained to prevent this from occurring.
+        - **Hope this is a pragmatic way forward**
 
-3. PLHIV estimates for all years are from Spectrum; however, our projection file (2010 - 2014), differs from that provided by Kenya.
+3. PLHIV estimates for all years are from Spectrum; however, our projection file (2010 - 2014), differs from that provided by Kenya - **Done**
     - The PLHIV estimate given by Kenyan team is _way_ higher than our Spectrum projection file.
     - Revert to using our 2015 estimate here.
 
-4. Jeff raised the point of why we believe the 2010 data, but then are saying we don't neccessarily believe the 2015 data?
-    - Good point, and in reality, we believe neither, so we will estimate starting positions in ranges around the 2010 data.
-    - For each random draw of parameter sets, we will seed the model with values within a range of the 2010 data.
+4. Jeff raised the point of why we believe the 2010 data, but then are saying we don't necessarily believe the 2015 data? **Done**
+    - Good point, and in reality, we believe neither, so we will estimate starting positions about the 2010 data.
+    - For each random draw of parameter sets, we will seed the model with values within a range around the 2010 data.
+        - Currently LHS between 0.5 and 1.5 of the 2010 estimates. **Done**
+        - Could switch to drawing normally distributed deviates? (sd = ?)
+    - Do we assume the relationship between cascade 'bars' are fixed? For instance, do we allow the estimate of PLHIV Diagnosed to be < PLHIV in care?
+        - The consequence for the model is that a category may get a negative value. For instance:
+            - `'PLHIV Diagnosed but not in care' = 'PLHIV' - 'PLHIV Diagnosed AND in Care'`
+            - Although this does not impact cascade bar results?
+            - I think we do _want_ this randomness, it allows the model to try and make sense of all the BS in the data.
+                - Although, it does result in this negative trend in PLHIV...
 
 5. Re-weight calibration - **Done**
     - 100% for green
     - 50% for amber
     - 10% for red
 
-6. Switch to running a tonne of iterations, and only picking results that fall under _x_
-    - Need to define _x_
+6. Switch to running a tonne of iterations, and only picking results that fall under _x_ - **Done**
+    - Need to define _x_.
+        - _x_ is defined as total error per simulation `<1e11`. 100 results fall under this, in about 2k simulations.
+    - Otherwise we are just picking the best of a bad bunch.
+        - Although, we could still have 'bad' results with the current approach.
 
 7. Conversion of projection results to NUMBERS, not rates? (as requested by countries)
 
 8. Feed into progression model and demo to everyone by end of next week.
+
+9. Need to think a little bit about what 'users' are going to put vs. what we are _providing_ them.
+    - I've got a lot of hats on here.
+
+---
+### General Queries
+
+1. Parameter ranges?
+    - How do I pick sensible bounds for parameters?
+        - Currently, I have a default value (taken from the AMPATH cascade model), and I set the max and min values by multiplying the default by 5 (min) and 0.1 (max) for rates.
+    - How do I pick sensible bounds for initial values?
+        - Currently, I just use a minimum of 90% and maximum of 110% of the 2010 data. I randomly sample using LHS to pick values.
+        - Could switch to normally distributed values?
+
