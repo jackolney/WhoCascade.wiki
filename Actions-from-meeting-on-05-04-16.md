@@ -56,3 +56,9 @@
         - Currently, I just use a minimum of 90% and maximum of 110% of the 2010 data. I randomly sample using LHS to pick values.
         - Could switch to normally distributed values?
 
+---
+### Data Explanation
+_Need to explain EACH data point during the calibration_
+
+- 'PLHIV in Care' for 2015 is way higher than in other years. This is because the Kenyan team gave us an absolute number of persons in care in 2015. We calculated that this equates to 57% of PLHIV being engaged in care in 2015. We then multiplied estimates for PLHIV by 0.57 to arrive at estimates for PLHIV in care for the years 2010 to 2014.
+    - An issue arises because the Spectrum projection files used by the Kenyan team for providing estimates for PLHIV differ from our projection file. As a result the Kenyan estimate for PLHIV in 2015 is much higher than our estimate (as explained above). If we then compare the '# of PLHIV' to the '# PLHIV in care' using the Kenyan estimates we find that **57%** of PLHIV are in care in 2015. However, if we use the '# of PLHIV' from _our_ projection file, we find that **67%** of PLHIV are in care in 2015.
