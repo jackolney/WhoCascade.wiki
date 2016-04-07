@@ -47,6 +47,7 @@
     - I've got a lot of hats on here.
 
 10. Pipe LTFU persons from calibration model into projection model.
+   - This will definitely help with figures like the 'Powers Cascade'; although, we may eventually ditch this anyway.
 
 ---
 ### General Queries
