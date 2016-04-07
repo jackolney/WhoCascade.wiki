@@ -46,6 +46,8 @@
 9. Need to think a little bit about what 'users' are going to put vs. what we are _providing_ them.
     - I've got a lot of hats on here.
 
+10. Pipe LTFU persons from calibration model into projection model.
+
 ---
 ### General Queries
 
