@@ -39,7 +39,7 @@
     - Otherwise we are just picking the best of a bad bunch.
         - Although, we could still have 'bad' results with the current approach.
 
-7. Conversion of projection results to NUMBERS, not rates? (as requested by countries)
+7. Conversion of projection results to NUMBERS, not rates? (as requested by countries) - **Done**
 
 8. Feed into progression model and demo to everyone by end of next week.
 
