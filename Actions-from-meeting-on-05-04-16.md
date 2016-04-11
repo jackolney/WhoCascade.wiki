@@ -51,6 +51,7 @@
 
 11. When we are simulating a range of interventions impacting care, I will be simulating several thousand sets of parameters for each intervention. Am I to also simulate each simulation parameter set with each of the hundred or so parameter sets produced during calibration?
    - Hesitant about making the model too _heavy_ and potentially sluggish?
+   - Use the _mean_ initially, then time and update to include all parameter permutations.
 
 ---
 ### General Queries
