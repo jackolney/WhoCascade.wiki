@@ -46,8 +46,11 @@
 9. Need to think a little bit about what 'users' are going to put vs. what we are _providing_ them.
     - I've got a lot of hats on here.
 
-10. Pipe LTFU persons from calibration model into projection model.
+10. Pipe LTFU persons from calibration model into projection model. - **Done**
    - This will definitely help with figures like the 'Powers Cascade'; although, we may eventually ditch this anyway.
+
+11. When we are simulating a range of interventions impacting care, I will be simulating several thousand sets of parameters for each intervention. Am I to also simulate each simulation parameter set with each of the hundred or so parameter sets produced during calibration?
+   - Hesitant about making the model too _heavy_ and potentially sluggish?
 
 ---
 ### General Queries
