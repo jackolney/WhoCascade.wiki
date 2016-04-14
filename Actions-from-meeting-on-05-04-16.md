@@ -63,6 +63,12 @@
         - Currently, I just use a minimum of 90% and maximum of 110% of the 2010 data. I randomly sample using LHS to pick values.
         - Could switch to normally distributed values?
 
+2. We need a rethink of the optimisation output?
+   - How can we best display it?
+   - # of additional persons needing to be tested etc.?
+   - Some sort of geom_density / geom_violin plot?
+   - By not taking the mean of the calibration plots? (if we simulate 4k combinations of interventions, then if we have to do them by 4k * 100 for say 100 sampled parameter sets. it. gets. slow!)
+
 ---
 ### Data Explanation
 _Need to explain EACH data point during the calibration_
