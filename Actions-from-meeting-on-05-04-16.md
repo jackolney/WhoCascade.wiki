@@ -25,7 +25,7 @@
         - The consequence for the model is that a category may get a negative value. For instance:
             - `'PLHIV Diagnosed but not in care' = 'PLHIV' - 'PLHIV Diagnosed AND in Care'`
             - Although this does not impact cascade bar results?
-            - I think we do _want_ this randomness, it allows the model to try and make sense of all the BS in the data.
+            - I think we do _want_ this randomness, it allows the model to try and make sense of all the noise in the data.
                 - Although, it does result in this negative trend in PLHIV...
 
 5. Re-weight calibration - **Done**
