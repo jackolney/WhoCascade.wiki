@@ -41,7 +41,7 @@
 
 7. Conversion of projection results to NUMBERS, not rates? (as requested by countries) - **Done**
 
-8. Feed into progression model and demo to everyone by end of next week.
+8. Feed into progression model and demo to everyone by end of next week. - **Done**
 
 9. Need to think a little bit about what 'users' are going to put vs. what we are _providing_ them.
     - I've got a lot of hats on here.
