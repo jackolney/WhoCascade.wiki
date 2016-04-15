@@ -58,7 +58,7 @@
 
 1. Parameter ranges?
     - How do I pick sensible bounds for parameters?
-        - Currently, I have a default value (taken from the AMPATH cascade model), and I set the max and min values by multiplying the default by 5 (min) and 0.1 (max) for rates.
+        - Currently, I have a default value (taken from the AMPATH cascade model), and I set the max and min values by multiplying the default by 5 (max) and 0.1 (min).
     - How do I pick sensible bounds for initial values?
         - Currently, I just use a minimum of 90% and maximum of 110% of the 2010 data. I randomly sample using LHS to pick values.
         - Could switch to normally distributed values?
