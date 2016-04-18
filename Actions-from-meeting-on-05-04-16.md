@@ -47,15 +47,16 @@
 
 8. Feed into progression model and demo to everyone by end of next week. - **Done**
 
-9. Need to think a little bit about what 'users' are going to put vs. what we are _providing_ them.
-    - I've got a lot of hats on here.
+9. Need to think a little bit about what 'users' are going to enter into the model vs. what the model is _providing_ them.
 
 10. Pipe LTFU persons from calibration model into projection model. - **Done**
-   - This will definitely help with figures like the 'Powers Cascade'; although, we may eventually ditch this anyway.
+   - As before we were just assuming _zero_ persons LTFU in 2015, clearly unrealistic.
 
-11. When we are simulating a range of interventions impacting care, I will be simulating several thousand sets of parameters for each intervention. Am I to also simulate each simulation parameter set with each of the hundred or so parameter sets produced during calibration?
-   - Hesitant about making the model too _heavy_ and potentially sluggish?
-   - Use the _mean_ initially, then time and update to include all parameter permutations.
+11. When we are simulating a range of interventions impacting care, I will be simulating several thousand permutations of interventions (n=4,096). Am I to also simulate each simulation parameter set with each of the hundred or so parameter sets produced during calibration?
+   - 4096 * 100 = 409,600 simulations.
+   - Hesitant about making the model too sluggish if I ran all these simulations.
+   - Currently, 4,096 simulations takes about 40 seconds. So extrapolating that, about 66 minutes for ~400,000 simulations.
+   - For now, I'll take the mean value of each parameter derived from the 100 calibration runs, use that as the baseline and compare all interventions runs against that.
 
 ---
 ### General Queries
@@ -63,21 +64,20 @@
 1. Parameter ranges?
     - How do I pick sensible bounds for parameters?
         - Currently, I have a default value (taken from the AMPATH cascade model), and I set the max and min values by multiplying the default by 5 (max) and 0.1 (min).
-    - How do I pick sensible bounds for initial values?
-        - Currently, I just use a minimum of 90% and maximum of 110% of the 2010 data. I randomly sample using LHS to pick values.
+    - How do I pick sensible bounds for initial values of the model?
+        - Currently, I set a minimum of 90% and maximum of 110% of the 2010 estimates and randomly sample using LHS to pick values.
         - Could switch to normally distributed values?
 
-2. We need a rethink of the optimisation output?
+2. Need to rethink optimisation output.
    - How can we best display it?
-   - # of additional persons needing to be tested etc.?
-   - Some sort of geom_density / geom_violin plot?
-   - By not taking the mean of the calibration plots? (if we simulate 4k combinations of interventions, then if we have to do them by 4k * 100 for say 100 sampled parameter sets. it. gets. slow!)
+       - I'm thinking a variation on a heat map to illustrate the changes required to improve population health.
+   - # of additional persons needing to be tested etc.? (this was a request from several countries in Marrakech)
+       - Keen to have a solid value for how many additional diagnoses, how many additional persons must be initiated onto ART etc.
 
 ---
 ### Data Explanation
-_Need to explain EACH data point during the calibration_
 
-- 'PLHIV in Care' for 2015 is way higher than in other years. This is because the Kenyan team gave us an absolute number of persons in care in 2015. We calculated that this equates to 57% of PLHIV being engaged in care in 2015. We then multiplied estimates for PLHIV by 0.57 to arrive at estimates for PLHIV in care for the years 2010 to 2014.
+- 'PLHIV in Care' estimate for 2015 is way higher than in other years. This is because the Kenyan team gave us an absolute number of persons in care in 2015. We calculated that this equates to 57% of PLHIV being engaged in care in 2015. We then multiplied estimates for PLHIV by 0.57 to arrive at estimates for PLHIV in care for the years 2010 to 2014.
     - An issue arises because the Spectrum projection files used by the Kenyan team for providing estimates for PLHIV differ from our projection file. As a result the Kenyan estimate for PLHIV in 2015 is much higher than our estimate (as explained above). If we then compare the '# of PLHIV' to the '# PLHIV in care' using the Kenyan estimates we find that **57%** of PLHIV are in care in 2015. However, if we use the '# of PLHIV' from _our_ projection file, we find that **67%** of PLHIV are in care in 2015.
 
 - Explain why estimates of 'PLHIV Diagnosed' are lower than 'PLHIV in Care' in 2010 data.
