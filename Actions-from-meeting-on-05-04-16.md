@@ -23,7 +23,7 @@
         - Could switch to drawing normally distributed deviates? (sd = ?)
     - Do we assume the relationship between cascade 'bars' are fixed? For instance, do we allow the estimate of PLHIV Diagnosed to be < PLHIV in care?
         - The consequence for the model is that a category may get a negative value. For instance:
-            - `'PLHIV Diagnosed but not in care' = 'PLHIV' - 'PLHIV Diagnosed AND in Care'`
+            - `'PLHIV Diagnosed but not in care' = 'PLHIV Diagnosed' - 'PLHIV in Care'`
             - Although this does not impact cascade bar results?
             - I think we do _want_ this randomness, it allows the model to try and make sense of all the noise in the data.
                 - Although, it does result in this negative trend in PLHIV...
