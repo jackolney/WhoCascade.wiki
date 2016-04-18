@@ -33,6 +33,10 @@
     - 50% for amber
     - 10% for red
 
+    Where `w` is the calibration weight in the below equation and we weight individual data points within data sets:
+
+    > `(w(data - model)^2) / N`
+
 6. Switch to running a tonne of iterations, and only picking results that fall under _x_ - **Done**
     - Need to define _x_.
         - _x_ is defined as total error per simulation `<1e11`. 100 results fall under this, in about 2k simulations.
