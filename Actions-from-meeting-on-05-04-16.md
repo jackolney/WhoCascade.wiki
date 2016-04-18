@@ -17,7 +17,7 @@
     - Revert to using our 2015 estimate here.
 
 4. Jeff raised the point of why we believe the 2010 data, but then are saying we don't necessarily believe the 2015 data? **Done**
-    - Good point, and in reality, we believe neither, so we will estimate starting positions about the 2010 data.
+    - Good point, and in reality, we should be suspicious of both, so we will estimate starting positions about the 2010 data.
     - For each random draw of parameter sets, we will seed the model with values within a range around the 2010 data.
         - Currently LHS between 0.5 and 1.5 of the 2010 estimates. **Done**
         - Could switch to drawing normally distributed deviates? (sd = ?)
