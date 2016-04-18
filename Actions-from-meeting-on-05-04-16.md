@@ -26,7 +26,7 @@
             - `'PLHIV Diagnosed but not in care' = 'PLHIV Diagnosed' - 'PLHIV in Care'`
             - Although this does not impact cascade bar results?
             - I think we do _want_ this randomness, it allows the model to try and make sense of all the noise in the data.
-                - Although, it does result in this negative trend in PLHIV...
+                - Although, it does result in this negative trend in calibrated estimates of PLHIV.
 
 5. Re-weight calibration - **Done**
     - 100% for green
