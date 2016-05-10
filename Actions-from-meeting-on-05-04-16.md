@@ -35,7 +35,7 @@
 
     Where `w` is the calibration weight in the below equation and we weight individual data points within data sets:
 
-    > `(w(data - model)^2) / N`
+    > `(w*(data - model)^2) / N`
 
 6. Switch to running a tonne of iterations, and only picking results that fall under _x_ - **Done**
     - Need to define _x_.
