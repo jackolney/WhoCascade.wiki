@@ -26,7 +26,7 @@
     - Plot of % achieving Viral Suppression vs. Additional Cost (relative to baseline)?
     - DALYs vs. Cost?
     - Some sort of heat-map?
-    - What about this? [ADD LINK]
+    - [What about this?](https://github.com/jackolney/WhoCascade/wiki/Optimisation-Output-Idea)
 
 ## Development Timeline
 - Aiming to be fully finished by Zagreb meeting in September / October
