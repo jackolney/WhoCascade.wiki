@@ -1,6 +1,9 @@
 ## Overarching
 - Data issues
     - Calibration: how do we handle conflicting / non-sensical data? (do we continue extrapolating it over time and let the structural constraints of the model sort everything out?)
+- App availability
+    - Currently live on a local shiny-server within DIDE.
+    - Questions marks over whether we can point a URL at it (potential security concerns from Imperial, need to discuss with Wes, Chris & Rich)
 
 ## Calibration
 - [Traffic light development](https://github.com/jackolney/WhoCascade/wiki/%22Traffic-Light%22-%E2%80%93%C2%A0Data-Classification)
