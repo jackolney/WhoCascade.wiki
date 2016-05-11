@@ -9,7 +9,7 @@
 ## Projection
 - Error bars displaying max / min range of results
 - Usefulness of violin plots (I think we should remove)
-- Tabulate results (in a modal perhaps?)
+- Tabulate results?
 
 ## Interventions / Optimisation
 - Selection of interventions
