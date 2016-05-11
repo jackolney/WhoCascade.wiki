@@ -3,7 +3,7 @@
     - Calibration: how do we handle conflicting / non-sensical data? (do we continue extrapolating it over time and let the structural constraints of the model sort everything out?)
 
 ## Calibration
-- Traffic light development ([here](https://github.com/jackolney/WhoCascade/wiki/%22Traffic-Light%22-%E2%80%93%C2%A0Data-Classification))
+- [Traffic light development](https://github.com/jackolney/WhoCascade/wiki/%22Traffic-Light%22-%E2%80%93%C2%A0Data-Classification)
 - Error bars illustrating maximum / minimum range of results
 
 ## Projection
