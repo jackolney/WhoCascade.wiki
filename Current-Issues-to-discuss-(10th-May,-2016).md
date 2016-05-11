@@ -1,7 +1,7 @@
 ## Overarching
-- Data issues
+- _Data issues_
     - Calibration: how do we handle conflicting / non-sensical data? (do we continue extrapolating it over time and let the structural constraints of the model sort everything out?)
-- App availability
+- _App availability_
     - Currently live on a local shiny-server within DIDE.
     - Questions marks over whether we can point a URL at it (potential security concerns from Imperial, need to discuss with Wes, Chris & Rich)
 
@@ -24,3 +24,13 @@
     - Plot of % achieving Viral Suppression vs. Additional Cost (relative to baseline)?
     - DALYs vs. Cost?
     - Some sort of heat-map?
+
+## Development Timeline
+- Aiming to be fully finished by Zagreb meeting in September / October
+- Demo latest version to WHO sooner?
+    - Should keep Daniel and Txema in a loop with regards to progress
+    - MeSH involvement on traffic light work?
+- When should we start pulling together an accompanying paper?
+    - Release of source code and R-packages for running the model (ready)
+    - App release too?
+    - Pass to country teams?
