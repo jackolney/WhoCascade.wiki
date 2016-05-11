@@ -18,12 +18,15 @@
 - Selection of interventions
     - Slider where we adjust the rate?
     - Slider where we adjust the _additional_ number of persons that must be tested / treated etc?
+    - Perhaps the intervention 'detail' should be behind a button (as it currently is), and does you detail about the rates simulated etc. but that the user doesn't need to look at that.
 - Best layout for optimisation wizard? (how should it look?)
     - Should it be dynamic? (query over whether I can get fast enough animations in the sliders to keep up with the number of iterations of the model)
+    - Are the sliders on the RHS of the wizard page useful? (currently just dummies, but not sure what they should show?)
 - How do we display the output?
     - Plot of % achieving Viral Suppression vs. Additional Cost (relative to baseline)?
     - DALYs vs. Cost?
     - Some sort of heat-map?
+    - What about this? [ADD LINK]
 
 ## Development Timeline
 - Aiming to be fully finished by Zagreb meeting in September / October
