@@ -46,7 +46,8 @@ _Some quick notes on the current progress of the model_
     - Is this too confusing?
     - Could show a 'cloud' of results somehow?
 
-- Usefulness of violin plots on 90-90-90 figure (I think we should remove)
+- Usefulness of violin plots on 90-90-90 figure
+    - Removed.
 
 - Tabulate results? (in some sort of overlay?)
 
