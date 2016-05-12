@@ -35,7 +35,7 @@ _Some quick notes on the current progress of the model_
 
 - Calibration involves running thousands of simulations and picking those with total error under `x`
     - `x` is defined as total error per simulation `<1e11` (adjustable in app)
-    - We run simulations until we have 100 parameter sets that give a total error of <1e11 (adjustable in app)
+    - We run simulations until we have 100 parameter sets that give a total error of `<1e11` (adjustable in app)
     - Currently takes a couple of minutes.
 
 - Error bars illustrating maximum / minimum range of results
