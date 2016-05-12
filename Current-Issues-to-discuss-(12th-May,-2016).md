@@ -25,7 +25,7 @@ _Some quick notes on the current progress of the model_
             | ----------| --------------------------------------------------------------|
             _rho_       | Diagnosis rate                                                |
             _q_         | Proportion of individuals linking to care                     |
-            _epsilon_   | Linkage rate (then multiplied by q)                           |
+            _epsilon_   | Linkage rate (then multiplied by _q_)                           |
             _gamma_     | ART initiation rate for diagnosed individuals in care         |
             _theta_     | ART initiation rate for individuals not in care               |
             _kappa_     | Pre-ART dropout rate                                          |
