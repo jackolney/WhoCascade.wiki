@@ -16,7 +16,9 @@ These colours represent those of a traffic light and will be used by the model t
     | Red    | 0.1    |
 
 - This weighting system allows the model to focus on any 'green' data, consider 'amber' data and only be slightly influenced by 'red' data.
+
 - The intent of this system is to allow potentially conflicting data to be coerced into a coherent scale that can easily be interpreted by the model.
+
 - As of now (10/05/16), calibration data has been broadly categorised into different colours, but only based upon my own opinion of data types.
 
 For example:
