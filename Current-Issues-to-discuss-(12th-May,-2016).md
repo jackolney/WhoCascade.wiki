@@ -1,11 +1,4 @@
-## Overarching
-- _App availability_
-    - Currently live on a local shiny-server within DIDE.
-        - Questions marks over whether we can point a URL at it (potential security concerns from Imperial, need to discuss with Wes, Chris & Rich)
-        - Additionally, only runs one R process so if multiple users are trying to calibrate the model simultaneously, things might grind to a halt.
-    - Previous version still live on: https://jackolney.shinyapps.io/CascadeDashboard/
-        - Only allows one instance (and one user) to be running at any time.
-        - Free tier is secure and provides 24 compute-hours per month.
+_Some quick notes on the current progress of the model_
 
 ## Calibration
 - _Data issues_
@@ -33,6 +26,14 @@
     - DALYs vs. Cost?
     - Some sort of heat-map?
     - [What about this?](https://github.com/jackolney/WhoCascade/wiki/Optimisation-Output-Idea)
+
+## Publishing App
+- Currently live on a local shiny-server within DIDE.
+    - Questions marks over whether we can point a URL at it (potential security concerns from Imperial, need to discuss with Wes, Chris & Rich)
+    - Additionally, only runs one R process so if multiple users are trying to calibrate the model simultaneously, things might grind to a halt.
+- Previous version still live on: https://jackolney.shinyapps.io/CascadeDashboard/
+    - Only allows one instance (and one user) to be running at any time.
+    - Free tier is secure and provides 24 compute-hours per month.
 
 ## Development Timeline
 - Aiming to be fully finished by Zagreb meeting in September / October
