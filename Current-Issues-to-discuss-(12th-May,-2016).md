@@ -42,8 +42,8 @@ _Some quick notes on the current progress of the model_
 - Error bars displaying max / min range of results
     - Is this too confusing?
     - Could show a 'cloud' of results somehow?
-- Usefulness of violin plots (I think we should remove)
-- Tabulate results?
+- Usefulness of violin plots on 90-90-90 figure (I think we should remove)
+- Tabulate results? (in some sort of overlay?)
 
 ## Interventions / Optimisation
 - Selection of interventions
@@ -56,7 +56,6 @@ _Some quick notes on the current progress of the model_
 - How do we display the output?
     - Plot of % achieving Viral Suppression vs. Additional Cost (relative to baseline)?
     - DALYs vs. Cost?
-    - Some sort of heat-map?
     - [What about this?](https://github.com/jackolney/WhoCascade/wiki/Optimisation-Output-Idea)
 
 ## Publishing App
