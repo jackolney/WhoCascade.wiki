@@ -10,8 +10,7 @@ _Some quick notes on the current progress of the model_
         - How do I pick sensible bounds for parameters?
             - Currently, I have a default value (taken from the AMPATH cascade model), and I set the max and min values by multiplying the default by 5 (max) and 0.1 (min).
         - How do I pick sensible bounds for initial values of the model?
-            - Currently, I set a minimum of 90% and maximum of 110% of the 2010 estimates and randomly sample using LHS to pick values.
-            - Could switch to normally distributed values?
+            - Currently, I use ±10% of the 2010 estimates and randomly sample using LHS to pick values.
 - Error bars illustrating maximum / minimum range of results
 
 ## Projection
