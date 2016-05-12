@@ -40,6 +40,8 @@ _Some quick notes on the current progress of the model_
 
 ## Projection
 - Error bars displaying max / min range of results
+    - Is this too confusing?
+    - Could show a 'cloud' of results somehow?
 - Usefulness of violin plots (I think we should remove)
 - Tabulate results?
 
