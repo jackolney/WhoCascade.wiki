@@ -4,7 +4,14 @@ _Some quick notes on the current progress of the model_
 - _Data issues_
     1. How do we handle [conflicting / non-sensical data](https://github.com/jackolney/WhoCascade/wiki/Actions-from-meeting-on-05-04-16#data-explanation)? (do we continue extrapolating it over time and let the structural constraints of the model sort everything out?)
     2. How we handle country treatment guidelines (as we don't capture WHO Stages in this model)
+        - Currently
     3. Data sources ([traffic light development](https://github.com/jackolney/WhoCascade/wiki/%22Traffic-Light%22-%E2%80%93%C2%A0Data-Classification))
+    4. Calibration Parameter Ranges
+        - How do I pick sensible bounds for parameters?
+            - Currently, I have a default value (taken from the AMPATH cascade model), and I set the max and min values by multiplying the default by 5 (max) and 0.1 (min).
+        - How do I pick sensible bounds for initial values of the model?
+            - Currently, I set a minimum of 90% and maximum of 110% of the 2010 estimates and randomly sample using LHS to pick values.
+            - Could switch to normally distributed values?
 - Error bars illustrating maximum / minimum range of results
 
 ## Projection
