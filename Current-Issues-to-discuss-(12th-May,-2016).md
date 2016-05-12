@@ -1,7 +1,11 @@
 ## Overarching
 - _App availability_
     - Currently live on a local shiny-server within DIDE.
-    - Questions marks over whether we can point a URL at it (potential security concerns from Imperial, need to discuss with Wes, Chris & Rich)
+        - Questions marks over whether we can point a URL at it (potential security concerns from Imperial, need to discuss with Wes, Chris & Rich)
+        - Additionally, only runs one R process so if multiple users are trying to calibrate the model simultaneously, things might grind to a halt.
+    - Previous version still live on: https://jackolney.shinyapps.io/CascadeDashboard/
+        - Only allows one instance (and one user) to be running at any time.
+        - Free tier is secure and provides 24 compute-hours per month.
 
 ## Calibration
 - _Data issues_
