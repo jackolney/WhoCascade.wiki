@@ -7,6 +7,7 @@ _Actions arising from meeting on 12-05-16_
          - Action: prevent user from entering 'PLHIV in Care' value that exceeds 'PLHIV Diagnosed' value in 2015.
          - Action: remove assumptions over time for 'PLHIV Diagnosed' (perhaps)
 
+
 2. Re-run model for Kenya - getting it right
 
 3. Run model for Tanzania
@@ -30,9 +31,7 @@ _Actions arising from meeting on 12-05-16_
     - Amber = Caution
     - Red = Care / Danger
 
-`mu` should not exceed 0.005 (and keep it fixed over time, do not allow calibration to alter it)
-
-
+`mu` should not exceed 0.005 (and keep it fixed over time, do not allow calibration to alter it) 
 
 ## Paper Plan
 
