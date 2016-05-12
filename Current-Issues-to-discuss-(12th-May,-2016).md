@@ -4,8 +4,7 @@ _Some quick notes on the current progress of the model_
 - _Data issues_
     1. How do we handle [conflicting / non-sensical data](https://github.com/jackolney/WhoCascade/wiki/Actions-from-meeting-on-05-04-16#data-explanation)? (do we continue extrapolating it over time and let the structural constraints of the model sort everything out?)
     2. How we handle country treatment guidelines (as we don't capture WHO Stages in this model)
-    3. Data sources (see traffic lights, below)
-- [Traffic light development](https://github.com/jackolney/WhoCascade/wiki/%22Traffic-Light%22-%E2%80%93%C2%A0Data-Classification)
+    3. Data sources ([traffic light development](https://github.com/jackolney/WhoCascade/wiki/%22Traffic-Light%22-%E2%80%93%C2%A0Data-Classification))
 - Error bars illustrating maximum / minimum range of results
 
 ## Projection
