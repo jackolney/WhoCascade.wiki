@@ -11,7 +11,9 @@ _Some quick notes on the current progress of the model_
 
     2. _**How we handle country treatment guidelines (as we don't capture WHO Stages in this model)**_
         - Currently just going by the CD4 thresholds (although many countries specify that if WHO stage IV can initiate immediately, might mean that we are underestimate ART scale up)
+
     3. _**Data sources ([traffic light development](https://github.com/jackolney/WhoCascade/wiki/%22Traffic-Light%22-%E2%80%93%C2%A0Data-Classification))**_
+
     4. _**Calibration Parameter Ranges**_
         - How do I pick sensible bounds for parameters?
             - Currently, I have a default value (taken from the AMPATH cascade model), and I set the max and min values by multiplying the default by 5 (max) and 0.1 (min).
@@ -39,38 +41,49 @@ _Some quick notes on the current progress of the model_
 - Error bars illustrating maximum / minimum range of results
 
 ## Projection
+
 - Error bars displaying max / min range of results
     - Is this too confusing?
     - Could show a 'cloud' of results somehow?
+
 - Usefulness of violin plots on 90-90-90 figure (I think we should remove)
+
 - Tabulate results? (in some sort of overlay?)
 
 ## Interventions / Optimisation
+
 - Selection of interventions
     - Slider where we adjust the rate?
     - Slider where we adjust the _additional_ number of persons that must be tested / treated etc?
     - Perhaps the intervention 'detail' should be behind a button (as it currently is), and does you detail about the rates simulated etc. but that the user doesn't need to look at that.
+
 - Best layout for optimisation wizard? (how should it look?)
     - Should it be dynamic? (query over whether I can get fast enough animations in the sliders to keep up with the number of iterations of the model)
     - Are the sliders on the RHS of the wizard page useful? (currently just dummies, but not sure what they should show?)
+
 - How do we display the output?
     - Plot of % achieving Viral Suppression vs. Additional Cost (relative to baseline)?
     - DALYs vs. Cost?
     - [What about this?](https://github.com/jackolney/WhoCascade/wiki/Optimisation-Output-Idea)
 
 ## Publishing App
+
 - Currently live on a local shiny-server within DIDE.
     - Questions marks over whether we can point a URL at it (potential security concerns from Imperial, need to discuss with Wes, Chris & Rich)
     - Additionally, only runs one R process so if multiple users are trying to calibrate the model simultaneously, things might grind to a halt.
+
 - Previous version still live on: https://jackolney.shinyapps.io/CascadeDashboard/
     - Only allows one instance (and one user) to be running at any time.
     - Free tier is secure and provides 24 compute-hours per month.
 
 ## Development Timeline
+
 - Aiming to be fully finished by Zagreb meeting in September / October
+
 - Demo latest version to WHO sooner?
     - Should keep Daniel and Txema in a loop with regards to progress
     - MeSH involvement on traffic light work?
+
 - When should we start pulling together an accompanying paper?
     - Release of source code and R-packages for running the model (ready)
     - App release too?
