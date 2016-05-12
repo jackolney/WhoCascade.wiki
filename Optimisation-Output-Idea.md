@@ -35,4 +35,4 @@ For example, if we found that 100 simulations of different combinations of inter
 
 Armed with this information we could then make statements like:
 
-_**"Compared to the baseline scenario, if you testing `x` more individuals by 2020, and put `y` more individuals onto treatment then you could achieve 90% viral suppression in the HIV community at a total cost of between `$aSmallAmount` and `$aLargeAmount`"**_
+_**"Compared to the baseline scenario, if you test `x` more individuals by 2020, and put `y` more individuals onto treatment, then you could achieve 90% viral suppression in the HIV community at a total cost of between `$aSmallAmount` and `$aLargeAmount`"**_
