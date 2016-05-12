@@ -21,11 +21,11 @@ _Some quick notes on the current progress of the model_
             - Currently, I use ±10% of the 2010 estimates and randomly sample using LHS to pick values.
         - Calibrated Parameters:
 
-            | Parameter | Description                                               |
-            | ----------| ----------------------------------------------------------|
+            | Parameter | Description                                                   |
+            | ----------| --------------------------------------------------------------|
             _rho_       | Diagnosis rate                                                |
             _q_         | Proportion of individuals linking to care                     |
-            _epsilon_   | Linkage rate                                                  |
+            _epsilon_   | Linkage rate (then multiplied by q)                           |
             _gamma_     | ART initiation rate for diagnosed individuals in care         |
             _theta_     | ART initiation rate for individuals not in care               |
             _kappa_     | Pre-ART dropout rate                                          |
