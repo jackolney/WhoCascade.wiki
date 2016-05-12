@@ -13,7 +13,22 @@ _Actions arising from meeting on 12-05-16_
 
 ## Under the hood changes
 
-1. 
+1. Error calculation should be `((|O - E|) / O) / N` and not be squared (double check)
+
+2. Produce a histogram of model fits - just for our internal review of the fitting process
+    - Attach this to a developer calibration page or something
+
+3. Vary incidence, using range around incidence from Spectrum (can pull the range down from Spectrum)
+    - PLHIV estimate should be based around Spectrum incidence (can't use prevalence as no HIV-negative individuals)
+
+4. During calibration, it would be nicer to see the error being less between model and data for 'green' values, than for 'red' values.
+
+4. For _**optimisation**_, we should be using our 'best fit' run from calibration (i.e. the run that produced the lowest total model error)
+
+5. Traffic light colours should be:
+    - Green = Good
+    - Amber = Caution
+    - Red = Care / Danger
 
 `mu` should not exceed 0.005 (and keep it fixed over time, do not allow calibration to alter it)
 
