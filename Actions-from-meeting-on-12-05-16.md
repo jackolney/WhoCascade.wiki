@@ -31,7 +31,10 @@ _Actions arising from meeting on 12-05-16_
     - Amber = Caution
     - Red = Care / Danger
 
-`mu` should not exceed 0.005 (and keep it fixed over time, do not allow calibration to alter it) 
+6. `mu` should not exceed 0.005 (and keep it fixed over time, do not allow calibration to alter it) 
+
+7. UI simplification - How can we make the interface simple yet still able to convey a complex message?
+    - Not quite an Apple product, yet.
 
 ## Paper Plan
 
