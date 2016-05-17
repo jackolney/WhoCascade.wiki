@@ -26,7 +26,7 @@ _Actions arising from meeting on 12-05-16_
 
 4. For _**optimisation**_, we should be using our 'best fit' run from calibration (i.e. the run that produced the lowest total model error)
 
-5. Traffic light colours should be:
+5. Traffic light colours should be: **Done**
     - Green = Good
     - Amber = Caution
     - Red = Care / Danger
