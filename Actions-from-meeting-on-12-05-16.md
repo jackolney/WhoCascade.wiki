@@ -7,6 +7,9 @@ _Actions arising from meeting on 12-05-16_
          - Action: prevent user from entering 'PLHIV in Care' value that exceeds 'PLHIV Diagnosed' value in 2015.
          - Action: remove assumptions over time for 'PLHIV Diagnosed' (perhaps)
 
+    - Only test parameter sets that make sense.
+         - Ignore anything that is going to throw negative values into the `initial()`.
+
 
 2. Re-run model for Kenya - getting it right
 
