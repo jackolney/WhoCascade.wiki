@@ -44,3 +44,8 @@ _Actions arising from meeting on 12-05-16_
 
 2. **Paper Two** - Results
     - Here are model results for a whole bunch of countries
+
+### Minor Fixed
+
+- Unified / clear / coherent UI design across all pages
+    - i.e. don't switch between coloured backgrounds and white backgrounds for help panels on different pages.
