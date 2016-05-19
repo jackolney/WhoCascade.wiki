@@ -2,16 +2,16 @@ _Actions arising from meeting on 12-05-16_
 
 ## The Big Goals
 
-1. Model right now doesn't kick up a fuss when we enter non-sensical data.
+1. Model right now doesn't kick up a fuss when we enter non-sensical data. - **Done**
     - Reconfigure model so that it throws up errors when you enter wrong data.
          - Action: prevent user from entering 'PLHIV in Care' value that exceeds 'PLHIV Diagnosed' value in 2015.
-         - Action: remove assumptions over time for 'PLHIV Diagnosed' (perhaps)
+         - Action: remove assumptions over time for 'PLHIV Diagnosed'.
 
-    - Only test parameter sets that make sense.
+    - Only test parameter sets that make sense. - **Done**
          - Ignore anything that is going to throw negative values into the `initial()`.
 
 
-2. Re-run model for Kenya - getting it right
+2. Re-run model for Kenya - getting it right.
 
 3. Run model for Tanzania
 
