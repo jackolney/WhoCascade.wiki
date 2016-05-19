@@ -55,6 +55,8 @@ _Actions arising from meeting on 12-05-16_
 
 - Unified / clear / coherent UI design across all pages
     - i.e. don't switch between coloured backgrounds and white backgrounds for help panels on different pages.
+    - Calibration re-hash of calibration output plot.
+        - Cascade 2010 is not useful. Separate plots into individual collapsible box's.
 
 - If an 'alert' exists, add it to a notification menu on the top right? (create example to test that this works)
 
