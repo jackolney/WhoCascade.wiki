@@ -17,8 +17,8 @@ _Actions arising from meeting on 12-05-16_
 
 ## Under the hood changes
 
-1. Error calculation should not be squared.
-    - **absolute error** `|O - E|`
+1. Error calculation should not be squared, use absolute difference instead - **Done**
+    - **absolute error** `|O - E|` (ignoring signs base::abs())
     - **relative error** `(|O - E|) / O` (error, relative to the thing you are measuring)
     - **relative error normalised by number of measurements** `((|O - E|) / O) / N`
 
