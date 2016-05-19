@@ -39,7 +39,7 @@ _Actions arising from meeting on 12-05-16_
 7. UI simplification - How can we make the interface simple yet still able to convey a complex message?
     - Not quite an Apple product, yet.
 
-8. Country selection -> 'pre-loaded data'
+8. Country selection -> 'pre-loaded data' - **Done**
     - Page will show data that we already have, then a button to 'calibrate' directly, and another to 'enter new data'
 
 ## Paper Plan
