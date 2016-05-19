@@ -22,7 +22,7 @@ _Actions arising from meeting on 12-05-16_
     - **relative error** `(|O - E|) / O` (error, relative to the thing you are measuring)
     - **relative error normalised by number of measurements** `((|O - E|) / O) / N`
 
-2. Produce a histogram of model fits - just for our internal review of the fitting process
+2. Produce a histogram of model fits - just for our internal review of the fitting process - **Done**
     - Attach this to a developer calibration page or something
 
 3. Vary incidence, using range around incidence from Spectrum (can pull the range down from Spectrum)
