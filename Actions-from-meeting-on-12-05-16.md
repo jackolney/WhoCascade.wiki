@@ -17,7 +17,10 @@ _Actions arising from meeting on 12-05-16_
 
 ## Under the hood changes
 
-1. Error calculation should be `((|O - E|) / O) / N` and not be squared (double check)
+1. Error calculation should not be squared.
+    - **absolute error** `|O - E|`
+    - **relative error** `(O - E) / O` (error, relative to the thing you are measuring)
+    - **relative error normalised by number of measurements** `((O - E) / O) / N`
 
 2. Produce a histogram of model fits - just for our internal review of the fitting process
     - Attach this to a developer calibration page or something
