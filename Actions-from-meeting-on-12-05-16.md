@@ -3,7 +3,7 @@ _Actions arising from meeting on 12-05-16_
 ## The Big Goals
 
 1. Model right now doesn't kick up a fuss when we enter non-sensical data. - **Done**
-    - Reconfigure model so that it throws up errors when you enter wrong data.
+    - Reconfigure model so that it throws up errors when you enter wrong data. - **Done**
          - Action: prevent user from entering 'PLHIV in Care' value that exceeds 'PLHIV Diagnosed' value in 2015.
          - Action: remove assumptions over time for 'PLHIV Diagnosed'.
 
