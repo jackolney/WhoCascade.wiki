@@ -27,6 +27,7 @@ _Actions arising from meeting on 12-05-16_
 
 3. Vary incidence, using range around incidence from Spectrum (can pull the range down from Spectrum)
     - PLHIV estimate should be based around Spectrum incidence (can't use prevalence as no HIV-negative individuals)
+        - _This is complicated, as we need to vary **incidence** (pulled from uncertainty analysis of Spectrum projections), but also the **initial number of PLHIV**, as that is indicative of prior incidence - so we need both._
 
 4. During calibration, it would be nicer to see the error being less between model and data for 'green' values, than for 'red' values.
 
