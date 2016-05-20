@@ -13,7 +13,9 @@ _Actions arising from meeting on 12-05-16_
 
 2. Re-run model for Kenya - getting it right.
 
-3. Run model for Tanzania
+3. Re-work optimisation UI / display of results. See [here](https://github.com/jackolney/WhoCascade/wiki/Optimisation-Output-Idea) for details.
+
+4. Run model for Tanzania
 
 ## Under the hood changes
 
