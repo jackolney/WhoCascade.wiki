@@ -48,6 +48,10 @@ _Actions arising from meeting on 12-05-16_
 8. Country selection -> 'pre-loaded data' - **Done**
     - Page will show data that we already have, then a button to 'calibrate' directly, and another to 'enter new data'
 
+9. Jeff keen for us to move away from displaying rates in interventions section.
+    - Should say testing `x` many more individuals per year.
+    - Placing `y` many more individuals onto treatment per year etc.
+
 ## Paper Plan
 
 
