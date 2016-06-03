@@ -71,7 +71,7 @@ _Actions arising from meeting on 12-05-16_
 
 - If an 'alert' exists, add it to a notification menu on the top right? (create example to test that this works)
 
-- Fixed rules for img's during data entry (they change ever-so slightly and it is deeply annoying)
+- Fixed rules for img's during data entry (they change ever-so slightly and it is deeply annoying) - **Done**
 
 - LaTeX Rmarkdown report
     - Finish adding detail to it.
