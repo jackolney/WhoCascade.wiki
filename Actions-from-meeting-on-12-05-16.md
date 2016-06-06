@@ -78,3 +78,23 @@ _Actions arising from meeting on 12-05-16_
 
 - Model Document
     - Update model document to reflect new changes and detail what I have done to date.
+
+---
+
+## Catch up with Jeff on 06/06/16
+
+1. Look at why viral suppression is sometimes zero in model calibration?
+
+2. Calibration Detail, why does it look like there is a negative trend in results?
+    - Show density of results. The max and min really invite criticism. I should be showing the density of results.
+    - Y-axis limits the SAME across all five plots.
+
+3. Range of theta, and the s1 to s7? Does this mean we overestimate `DX` or is that an artefact of too much HIV related mortality?
+
+4. `optim` to replace calibration? If we are just dumping everything and reverting to our best fit for optimisation?
+
+5. Can we back calculate to arrive at optimisation outputs and intervention results?
+
+6. Reign in the interventions, sigma 1,000% is crazy. Show outputs in terms of what we can achieve per year. But also think about how many people an intervention can act upon and BE REASONABLE!
+
+reference point for interventions. SQ
