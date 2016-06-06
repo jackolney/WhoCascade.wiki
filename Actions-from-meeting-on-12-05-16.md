@@ -13,7 +13,7 @@ _Actions arising from meeting on 12-05-16_
 
 2. Re-run model for Kenya - getting it right.
 
-3. Re-work optimisation UI / display of results. See [here](https://github.com/jackolney/WhoCascade/wiki/Optimisation-Output-Idea) for details.
+3. Re-work optimisation UI / display of results. See [here](https://github.com/jackolney/WhoCascade/wiki/Optimisation-Output-Idea) for details. - **Done**
 
 4. Run model for Tanzania
 
@@ -42,7 +42,7 @@ _Actions arising from meeting on 12-05-16_
 
 6. `mu` should not exceed 0.005 (and keep it fixed over time, do not allow calibration to alter it) - **Done**
 
-7. UI simplification - How can we make the interface simple yet still able to convey a complex message?
+7. UI simplification - How can we make the interface simple yet still able to convey a complex message? _ Getting there...
     - Not quite an Apple product, yet.
 
 8. Country selection -> 'pre-loaded data' - **Done**
@@ -64,12 +64,12 @@ _Actions arising from meeting on 12-05-16_
 ### Minor Fixes
 
 - Unified / clear / coherent UI design across all pages
-    - i.e. don't switch between coloured backgrounds and white backgrounds for help panels on different pages.
+    - i.e. don't switch between coloured backgrounds and white backgrounds for help panels on different pages. - **Done**
     - Calibration re-hash of calibration output plot. - **Done**
         - Cascade 2010 is not useful. Separate plots into individual collapsible box's.
-    - Optimisation UI re-hash.
+    - Optimisation UI re-hash. - **Done**
 
-- If an 'alert' exists, add it to a notification menu on the top right? (create example to test that this works)
+- If an 'alert' exists, add it to a notification menu on the top right? (create example to test that this works) - **Done**
 
 - Fixed rules for img's during data entry (they change ever-so slightly and it is deeply annoying) - **Done**
 
