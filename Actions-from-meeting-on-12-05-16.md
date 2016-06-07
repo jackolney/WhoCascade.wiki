@@ -97,4 +97,6 @@ _Actions arising from meeting on 12-05-16_
 
 6. Reign in the interventions, sigma 1,000% is crazy. Show outputs in terms of what we can achieve per year. But also think about how many people an intervention can act upon and BE REASONABLE!
 
+7. Treatment Guidelines - Allow "immediate ART"
+
 reference point for interventions. SQ
