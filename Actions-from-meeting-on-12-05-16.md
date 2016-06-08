@@ -89,7 +89,12 @@ _Actions arising from meeting on 12-05-16_
     - Show density of results. The max and min really invite criticism. I should be showing the density of results. - **Done**
     - Y-axis limits the SAME across all five plots. - **Done**
 
-3. Range of theta, and the s1 to s7? Does this mean we overestimate `DX` or is that an artefact of too much HIV related mortality?
+3. Why do we overestimate `DX` in 2012 (KAIS, 2012)???
+    - I thought it was s_1 to s_7, but it isn't.
+    - I thought it was the testing rate being too hight, it isn't.
+    - The problem is that by 2015, there are ~1M people in care... but in 2012 KAIS says that only 500k are in care. The model has to reconcile this with a single testing rate.
+    - Maybe ignoring preLTFU is the solution? (I'm really not sure though).
+    - Try, de-restricting ART initiation for patients entering through the side-door. i.e. remove treatment guidelines stuff in C/R source code.
 
 4. `optim` to replace calibration? If we are just dumping everything and reverting to our best fit for optimisation?
 
