@@ -93,7 +93,7 @@ _Actions arising from meeting on 12-05-16_
     - I thought it was s_1 to s_7, but it isn't.
     - I thought it was the testing rate being too hight, it isn't.
     - The problem is that by 2015, there are ~1M people in care... but in 2012 KAIS says that only 500k are in care. The model has to reconcile this with a single testing rate.
-    - Maybe ignoring preLTFU is the solution? (I'm really not sure though).
+    - Maybe ignoring preLTFU is the solution? (I'm really not sure though). This makes a _massive_ difference to results, but I am not sure it is correct.
     - Try, de-restricting ART initiation for patients entering through the side-door. i.e. remove treatment guidelines stuff in C/R source code.
 
 4. `optim` to replace calibration? If we are just dumping everything and reverting to our best fit for optimisation?
