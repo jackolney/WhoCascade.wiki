@@ -83,11 +83,11 @@ _Actions arising from meeting on 12-05-16_
 
 ## Catch up with Jeff on 06/06/16
 
-1. Look at why viral suppression is sometimes zero in model calibration?
+1. Look at why viral suppression is sometimes zero in model calibration? - **FIXED**
 
-2. Calibration Detail, why does it look like there is a negative trend in results?
-    - Show density of results. The max and min really invite criticism. I should be showing the density of results.
-    - Y-axis limits the SAME across all five plots.
+2. Calibration Detail, why does it look like there is a negative trend in results? - **FIXED**
+    - Show density of results. The max and min really invite criticism. I should be showing the density of results. - **Done**
+    - Y-axis limits the SAME across all five plots. - **Done**
 
 3. Range of theta, and the s1 to s7? Does this mean we overestimate `DX` or is that an artefact of too much HIV related mortality?
 
@@ -98,5 +98,7 @@ _Actions arising from meeting on 12-05-16_
 6. Reign in the interventions, sigma 1,000% is crazy. Show outputs in terms of what we can achieve per year. But also think about how many people an intervention can act upon and BE REASONABLE!
 
 7. Treatment Guidelines - Allow "immediate ART"
+
+8. Convert error bars to 95% CI's
 
 reference point for interventions. SQ
