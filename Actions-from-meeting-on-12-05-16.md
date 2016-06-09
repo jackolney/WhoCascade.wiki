@@ -104,7 +104,9 @@ _Actions arising from meeting on 12-05-16_
 
 7. Treatment Guidelines - Allow "immediate ART"
 
-8. Convert error bars to 95% CI's
+8. Convert error bars to 95% CI's:
+    - Calibration Model - **Done**
+    - Projection Model 
 
 9. Thoughts on whether the SIDE-DOOR should be imposing treatment guidelines on patients entering care? (currently, it does)
 
