@@ -89,7 +89,7 @@ _Actions arising from meeting on 12-05-16_
     - Show density of results. The max and min really invite criticism. I should be showing the density of results. - **Done**
     - Y-axis limits the SAME across all five plots. - **Done**
 
-3. Why do we overestimate `DX` in 2012 (KAIS, 2012)???
+3. Why do we overestimate `DX` in 2012 (KAIS, 2012) - [**SOLUTION**](https://github.com/jackolney/WhoCascade/issues/8)
     - I thought it was s_1 to s_7, but it isn't.
     - I thought it was the testing rate being too hight, it isn't.
     - The problem is that by 2015, there are ~1M people in care... but in 2012 KAIS says that only 500k are in care. The model has to reconcile this with a single testing rate.
@@ -97,8 +97,12 @@ _Actions arising from meeting on 12-05-16_
     - Try, de-restricting ART initiation for patients entering through the side-door. i.e. remove treatment guidelines stuff in C/R source code.
 
 4. `optim` to replace calibration? If we are just dumping everything and reverting to our best fit for optimisation?
+    - I am not convinced this is the right route forward.
+    - Due to the uncertainty around data and the simplicity of the model, I'm not convinced that we can commit to a single parameter set. Sure, one can fit to all the data, but in order to fit to the data the model may have to contort itself into something that is unrealistic. But by blasting thousands of parameter sets at the model, we can see the consensus between hundreds of potentially accurate parameter sets.
 
 5. Can we back calculate to arrive at optimisation outputs and intervention results?
+    - Also can we speed up the optimisation algorithms? (thus avoiding the reliance on a single parameter set for optimisation)
+    - But if we have to use a single parameter set, shouldn't we be using the _mean_ of all parameter sets that fit, as opposed to the 'best fit'??
 
 6. Reign in the interventions, sigma 1,000% is crazy. Show outputs in terms of what we can achieve per year. But also think about how many people an intervention can act upon and BE REASONABLE!
 
@@ -108,6 +112,7 @@ _Actions arising from meeting on 12-05-16_
     - Calibration Model - **Done**
     - Projection Model 
 
-9. Thoughts on whether the SIDE-DOOR should be imposing treatment guidelines on patients entering care? (currently, it does)
+9. Thoughts on whether the SIDE-DOOR should be imposing treatment guidelines on patients entering care? (currently, it does).
+    - **Yes, it should be.**
 
 reference point for interventions. SQ
