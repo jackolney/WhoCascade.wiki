@@ -104,7 +104,10 @@ _Actions arising from meeting on 12-05-16_
     - Also can we speed up the optimisation algorithms? (thus avoiding the reliance on a single parameter set for optimisation)
     - But if we have to use a single parameter set, shouldn't we be using the _mean_ of all parameter sets that fit, as opposed to the 'best fit'??
 
-6. Reign in the interventions, sigma 1,000% is crazy. Show outputs in terms of what we can achieve per year. But also think about how many people an intervention can act upon and BE REASONABLE!
+6. Reign in the interventions, sigma 1,000% is crazy. 
+    - Show outputs in terms of what we can achieve per year. 
+    - But also think about how many people an intervention can act upon and BE REASONABLE!
+        - Set reasonable upper limits for interventions, as a rate, but running in real time to illustrate the # of extra persons tested / treated PER YEAR.
 
 7. Treatment Guidelines - Allow "immediate ART" - **Done** _(also, all treatment guidelines can be changed by the user)_
 
