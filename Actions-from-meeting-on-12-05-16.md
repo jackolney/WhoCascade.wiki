@@ -100,9 +100,11 @@ _Actions arising from meeting on 12-05-16_
     - I am not convinced this is the right route forward.
     - Due to the uncertainty around data and the simplicity of the model, I'm not convinced that we can commit to a single parameter set. Sure, one can fit to all the data, but in order to fit to the data the model may have to contort itself into something that is unrealistic. But by blasting thousands of parameter sets at the model, we can see the consensus between hundreds of potentially accurate parameter sets.
 
-5. Can we back calculate to arrive at optimisation outputs and intervention results?
+5. Can we back calculate to arrive at optimisation outputs and intervention results? - I'm not entirely sure that we can. If we ignored incidence and mortality then yes, but we don't.
     - Also can we speed up the optimisation algorithms? (thus avoiding the reliance on a single parameter set for optimisation)
+        - Currently, simulating all permutations of six interventions or four strengths means we simulate `4^6 = 4,096` simulations. I could reduce this to three: `3^6 = 729 (20% reduction)`
     - But if we have to use a single parameter set, shouldn't we be using the _mean_ of all parameter sets that fit, as opposed to the 'best fit'??
+        - No, see [this](https://github.com/jackolney/WhoCascade/issues/9) for confirmation. We are _much_ better off using the 'best fit' simulation, and I think it is fine for this type of analysis.
 
 6. Reign in the interventions, sigma 1,000% is crazy. 
     - Show outputs in terms of what we can achieve per year. 
