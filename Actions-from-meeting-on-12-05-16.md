@@ -137,4 +137,6 @@ _Actions arising from meeting on 12-05-16_
     - Write a toy example to test.
     - Rich says no, `lsoda` allows variable time steps by approximating the Jacobian
 
-4. Colours of 90-90-90 projection plot should reflect the poor indicators (i.e. lowest is red, next is amber and the best indicator is green)
+4. During calibration, could easily take an initial sample of parameters, then apply a Gaussian to each and sample the parameter space more, to find multiple little bumps. Or alternatively, hunt in a more Markovian fashion.
+
+5. Colours of 90-90-90 projection plot should reflect the poor indicators (i.e. lowest is red, next is amber and the best indicator is green)
