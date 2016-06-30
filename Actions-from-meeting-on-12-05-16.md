@@ -73,10 +73,10 @@ _Actions arising from meeting on 12-05-16_
 
 - Fixed rules for img's during data entry (they change ever-so slightly and it is deeply annoying) - **Done**
 
-- LaTeX Rmarkdown report
+- LaTeX Rmarkdown report - **Done**
     - Finish adding detail to it.
 
-- Model Document
+- Model Document - **Done**
     - Update model document to reflect new changes and detail what I have done to date.
 
 ---
@@ -106,7 +106,7 @@ _Actions arising from meeting on 12-05-16_
     - But if we have to use a single parameter set, shouldn't we be using the _mean_ of all parameter sets that fit, as opposed to the 'best fit'??
         - No, see [this](https://github.com/jackolney/WhoCascade/issues/9) for confirmation. We are _much_ better off using the 'best fit' simulation, and I think it is fine for this type of analysis.
 
-6. Reign in the interventions, sigma 1,000% is crazy. 
+6. Reign in the interventions, sigma 1,000% is crazy. - **Done**
     - Show outputs in terms of what we can achieve per year. 
     - But also think about how many people an intervention can act upon and BE REASONABLE!
         - Set reasonable upper limits for interventions, as a rate, but running in real time to illustrate the # of extra persons tested / treated PER YEAR.
