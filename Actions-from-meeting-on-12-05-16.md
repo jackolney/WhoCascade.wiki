@@ -135,5 +135,6 @@ _Actions arising from meeting on 12-05-16_
 
 3. `deSolve::ode()` - current call uses default method `lsoda`, which automatically selects best solver, maybe switching to `rk` or `rk4` might result in a speed increase.
     - Write a toy example to test.
+    - Rich says no.
 
 4. Colours of 90-90-90 projection plot should reflect the poor indicators (i.e. lowest is red, next is amber and the best indicator is green)
