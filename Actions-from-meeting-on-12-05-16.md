@@ -42,7 +42,7 @@ _Actions arising from meeting on 12-05-16_
 
 6. `mu` should not exceed 0.005 (and keep it fixed over time, do not allow calibration to alter it) - **Done**
 
-7. UI simplification - How can we make the interface simple yet still able to convey a complex message? _ Getting there...
+7. UI simplification - How can we make the interface simple yet still able to convey a complex message? - **Done**
     - Not quite an Apple product, yet.
 
 8. Country selection -> 'pre-loaded data' - **Done**
@@ -63,7 +63,7 @@ _Actions arising from meeting on 12-05-16_
 
 ### Minor Fixes
 
-- Unified / clear / coherent UI design across all pages
+- Unified / clear / coherent UI design across all pages - **Done**
     - i.e. don't switch between coloured backgrounds and white backgrounds for help panels on different pages. - **Done**
     - Calibration re-hash of calibration output plot. - **Done**
         - Cascade 2010 is not useful. Separate plots into individual collapsible box's.
