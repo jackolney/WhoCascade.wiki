@@ -119,3 +119,21 @@ _Actions arising from meeting on 12-05-16_
 
 9. Thoughts on whether the SIDE-DOOR should be imposing treatment guidelines on patients entering care? (currently, it does).
     - **Yes, it should be.**
+
+---
+
+## Discussion with Dan K on 30/06/16
+
+1. Check calibration, am I normalising for each indicator? Or doing it by year?
+    - Calibration appears to fit better to PLHIV and PLHIV on ART then other points. Is this because there are 6x more PLHIV and PLHIV on ART points than Diagnosed (in the case of Kenya)
+
+2. Incidence figure. Why is incidence going up?
+    - Plot shows `Cumulative # of new infections / time` – is this correct?
+    - By 2020, ~50% of PLHIV have been in care but LTFU (usually after ART). This seems too high.
+        - Can either allow faster HIV progression amongst persons dropped out (like Andrew does)
+        - Or allow persons LTFU from ART to return to ART care.
+
+3. `deSolve::ode()` - current call uses default method `lsoda`, which automatically selects best solver, maybe switching to `rk` or `rk4` might result in a speed increase.
+    - Write a toy example to test.
+
+4. Colours of 90-90-90 projection plot should reflect the poor indicators (i.e. lowest is red, next is amber and the best indicator is green)
