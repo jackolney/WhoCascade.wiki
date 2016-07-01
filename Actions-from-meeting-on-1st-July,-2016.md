@@ -54,7 +54,7 @@
    - LIGHT & HEAVY.
    - Then interpolate to find the solution, as we only taking random samples of a parameter space.
 
-- Identify frontier algorithmically:
+- Identify frontier algorithmically (health production function):
    - If we have a cost / impact plot, then we could 'search' i.e. for each impact level, identify the lowest cost.
    - For the lowest cost and impact point, assess the _gradient_ of lines to next point. Pick the point with the highest gradient.
    - Idea being is that we want to find the right set of interventions that get us _just_ over 90-90-90, not exceed it.
