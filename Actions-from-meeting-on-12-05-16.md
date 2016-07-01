@@ -139,6 +139,6 @@ _Actions arising from meeting on 12-05-16_
 
 4. During calibration, could easily take an initial sample of parameters, then apply a Gaussian to each and sample the parameter space more, to find multiple little bumps. Or alternatively, hunt in a more Markovian fashion.
 
-5. Colours of 90-90-90 projection plot should reflect the poor indicators (i.e. lowest is red, next is amber and the best indicator is green)
+5. Colours of 90-90-90 projection plot should reflect the poor indicators (i.e. lowest is red, next is amber and the best indicator is green) - **Done**
 
 6. Does our incidence calculation need to include an increase in population size? Otherwise aren't we just assuming a constant background HIV-negative population, we need to allow the transmission probability to increase annually to reflect the increasing population size. In other words, we have `beta*I` but we need an `S/N`
