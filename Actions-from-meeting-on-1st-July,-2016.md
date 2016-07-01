@@ -10,28 +10,55 @@
     - Try all data GREEN
         - With all green, then fewer simulations will be accepted as total error will be larger.
 
-- Ensure that we are getting a better fit to data
+- Ensure that we are getting a better fit to data in Kenya, Tanzania and Zimbabwe (all countries really).
+
+- Consider moving to to a calibration method where we learn from experience
+    - Homebrew bayesian inference.
+    - Some sort of functions that put a Gaussian on the parameters that were good fits and then re-sample and iteratively get a better fit.
+    - Could have a hand vs. automatic calibration methods (still just an idea)
 
 ---
 
 ### Setup
 
-- Getting ready for anyone to enter ANY data on the model
+- Allow the user to either click on a country, or 'create' one.
+    - This means that they do can any key population or sub-national estimate.
 
+- From the 'Maps' page:
+    - User can enter country name.
+    - Enter incidence info.
+    - Enter CD4 distribution info
+    - Enter Treatment Guidelines
+    - Enter all the information that the model requires as a bare minimum to get off the ground.
 
 --- 
 
 ### Optimisation Changes
 
-Speak to Rich
+- Ideally want to be able to carry through all our 'accepted' parameter sets from calibration to optimisation.
 
-Speed it up.
+- Speak to Rich to see if there are any major bottlenecks in the app that are causing lag.
 
-Still need to show our uncertainty
+- Rather than just taking the best fitting parameter set:
+    - Take the 50 best fitting parameter sets.
+    - Or the best fitting set, PLUS a random selection of others
+    - Need to have some method of assessing the uncertainty in our parameters during optimisation.
 
+- _Speed it up_
+
+- Reduce number of 'strengths' to TWO:
+   - LIGHT & HEAVY.
+   - Then interpolate to find the solution, as we only taking random samples of a parameter space.
+
+- Identify frontier algorithmically:
+   - If we have a cost / impact plot, then we could 'search' i.e. for each impact level, identify the lowest cost.
+   - For the lowest cost and impact point, assess the _gradient_ of lines to next point. Pick the point with the highest gradient.
+   - Idea being is that we want to find the right set of interventions that get us _just_ over 90-90-90, not exceed it.
+       - We find the parameters that get us just over it, and then just under it and then interpolate (take an average of results) between them.
 
 --- 
 
 ### Results in General
 
-- Check 95% CI
+- Check 95% CI calculation, the intervals look _way_ too small.
+
