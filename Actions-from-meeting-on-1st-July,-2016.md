@@ -6,6 +6,8 @@
 
 - 1000 parameter sets for good simulations.
 
+- We would expect parameter distributions to be uniform (as LHS is uniformally sampling)
+
 - Check weights:
     - Try all data RED
         - With all red, then total errors will be smaller so more will be accepted.
