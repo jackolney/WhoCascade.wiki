@@ -124,7 +124,7 @@ _Actions arising from meeting on 12-05-16_
 
 ## Discussion with Dan K on 30/06/16
 
-1. Check calibration, am I normalising for each indicator? Or doing it by year?
+1. Check calibration, am I normalising for each indicator? Or doing it by year? - **Correct. Normalising for each indicator**
     - Calibration appears to fit better to PLHIV and PLHIV on ART then other points. Is this because there are 6x more PLHIV and PLHIV on ART points than Diagnosed (in the case of Kenya)
 
 2. Incidence figure. Why is incidence going up?
