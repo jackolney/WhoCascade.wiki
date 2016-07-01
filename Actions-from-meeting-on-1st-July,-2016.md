@@ -4,6 +4,8 @@
 
 - Go through all model parameters and tighten up priors (they should be reasonable, as in most cases, like ART dropout, they are sans data)
 
+- 1000 parameter sets for good simulations.
+
 - Check weights:
     - Try all data RED
         - With all red, then total errors will be smaller so more will be accepted.
