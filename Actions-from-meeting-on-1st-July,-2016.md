@@ -66,3 +66,4 @@
 
 - Check 95% CI calculation, the intervals look _way_ too small.
 
+- Colours of valueBox's should adhere to a consistent scheme throughout (don't mix colours and meanings etc.)
