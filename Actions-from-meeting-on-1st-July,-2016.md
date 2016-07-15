@@ -69,3 +69,11 @@
 - Check 95% CI calculation, the intervals look _way_ too small.
 
 - Colours of valueBox's should adhere to a consistent scheme throughout (don't mix colours and meanings etc.)
+
+---
+
+### Other To Do
+
+- Update 'traffic light' weights with information provided by Brian Rice et al.
+
+- Investigate linux server issues with generating LaTeX report
