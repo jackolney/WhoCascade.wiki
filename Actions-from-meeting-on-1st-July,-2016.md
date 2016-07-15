@@ -1,6 +1,6 @@
 ### Calibration
 
-- Omega (ART dropout rate) should be no more than `0.05 py^-1`
+- Omega (ART dropout rate) should be no more than `0.05 py^-1` - **Done**
 
 - Go through all model parameters and tighten up priors (they should be reasonable, as in most cases, like ART dropout, they are sans data)
 
