@@ -5,6 +5,8 @@
 - Go through all model parameters and tighten up priors (they should be reasonable, as in most cases, like ART dropout, they are sans data)
 
 - 1000 parameter sets for good simulations.
+    - Maybe suggest 100 as good for sample simulations
+    - Info box explaining this?
 
 - We would expect parameter distributions to be uniform (as LHS is uniformally sampling)
 
