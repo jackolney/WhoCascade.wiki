@@ -69,7 +69,7 @@
 
 - Check 95% CI calculation, the intervals look _way_ too small. - **Done**
 
-- Colours of valueBox's should adhere to a consistent scheme throughout (don't mix colours and meanings etc.)
+- Colours of valueBox's should adhere to a consistent scheme throughout (don't mix colours and meanings etc.) - **Done**
 
 ---
 
