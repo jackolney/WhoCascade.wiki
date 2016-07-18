@@ -62,6 +62,7 @@
    - Idea being is that we want to find the right set of interventions that get us _just_ over 90-90-90, not exceed it.
        - We find the parameters that get us just over it, and then just under it and then interpolate (take an average of results) between them.
 
+- Optimisation valueBoxes need to just go up to 90% because they are illustrated an interpolated view of hitting each 90.
 --- 
 
 ### Results in General
