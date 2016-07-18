@@ -2,7 +2,7 @@
 
 - Omega (ART dropout rate) should be no more than `0.05 py^-1` - **Done**
 
-- Go through all model parameters and tighten up priors (they should be reasonable, as in most cases, like ART dropout, they are sans data)
+- Go through all model parameters and tighten up priors (they should be reasonable, as in most cases, like ART dropout, they are sans data) - **Done**
 
 - 1000 parameter sets for good simulations.
     - Maybe suggest 100 as good for sample simulations
