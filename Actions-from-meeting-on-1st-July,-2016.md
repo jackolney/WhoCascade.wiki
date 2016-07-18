@@ -77,5 +77,6 @@
 
 - Update 'traffic light' weights with information provided by Brian Rice et al.
     - Still have some questions around whether we apply a single weight for a source irregardless of the indicator? Or have a more detailed for each indicator & source suggest a weight?
+    - Results slotted into data-entry section of model. Need to have further discussion around results and implications.
 
 - Investigate linux server issues with generating LaTeX report
