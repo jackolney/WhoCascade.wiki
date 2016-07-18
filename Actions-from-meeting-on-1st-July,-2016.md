@@ -18,7 +18,7 @@
 
 - Ensure that we are getting a better fit to data in Kenya, Tanzania and Zimbabwe (all countries really).
 
-- Consider moving to to a calibration method where we learn from experience
+- Consider moving to to a calibration method where we learn from experience (perhaps leave until end of checklist and then revisit)
     - Homebrew bayesian inference.
     - Some sort of functions that put a Gaussian on the parameters that were good fits and then re-sample and iteratively get a better fit.
     - Could have a hand vs. automatic calibration methods (still just an idea)
