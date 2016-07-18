@@ -4,9 +4,10 @@
 
 - Go through all model parameters and tighten up priors (they should be reasonable, as in most cases, like ART dropout, they are sans data) - **Done**
 
-- 1000 parameter sets for good simulations.
+- 1000 parameter sets for good simulations. - **Done**
     - Maybe suggest 100 as good for sample simulations
     - Info box explaining this?
+    - Have included an "optimise calibration for: speed or quality" button which do some pre-set calibration stuff
 
 - We would expect parameter distributions to be uniform (as LHS is uniformally sampling)
 
