@@ -11,7 +11,7 @@
 
 - We would expect parameter distributions to be uniform (as LHS is uniformally sampling) - **They are**
 
-- Check weights: **[SEE HERE](https://github.com/jackolney/WhoCascade/issues/12)**
+- Check weights: **[SEE HERE](https://github.com/jackolney/WhoCascade/issues/12)** **Done**
     - Try all data RED
         - With all red, then total errors will be smaller so more will be accepted.
     - Try all data GREEN
