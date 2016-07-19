@@ -9,7 +9,7 @@
     - Info box explaining this?
     - Have included an "optimise calibration for: speed or quality" button which do some pre-set calibration stuff
 
-- We would expect parameter distributions to be uniform (as LHS is uniformally sampling)
+- We would expect parameter distributions to be uniform (as LHS is uniformally sampling) - **They are**
 
 - Check weights:
     - Try all data RED
