@@ -26,18 +26,22 @@
 
 ---
 
-### Setup
+### Setup - **Done**
 
-- Allow the user to either click on a country, or 'create' one.
+- Allow the user to either click on a country, or 'create' one. - **Done**
     - This means that they do can any key population or sub-national estimate.
 
-- From the 'Maps' page:
+- From the 'Maps' page: - **Done**
     - User can enter country name.
     - Enter incidence info.
     - Enter CD4 distribution info
     - Enter Treatment Guidelines
     - Enter all the information that the model requires as a bare minimum to get off the ground.
 
+- Possible extension, allow countries on map to be 'edited'
+    - i.e. enable mission control buttons and present `MasterData`, allow it to be modified / added to.
+    - Thereby allowing any country to manipulate preset values
+    - Might be useful to be viewing reference / source columns here?
 --- 
 
 ### Optimisation Changes
