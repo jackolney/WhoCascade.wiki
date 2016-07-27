@@ -38,7 +38,7 @@
     - Enter Treatment Guidelines
     - Enter all the information that the model requires as a bare minimum to get off the ground.
 
-- Possible extension, allow countries on map to be 'edited'
+- Possible extension, allow countries on map to be 'edited' - **Done**
     - i.e. enable mission control buttons and present `MasterData`, allow it to be modified / added to.
     - Thereby allowing any country to manipulate preset values
     - Might be useful to be viewing reference / source columns here?
