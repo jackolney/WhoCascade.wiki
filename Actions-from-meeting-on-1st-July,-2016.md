@@ -74,6 +74,20 @@
     - Calculate frontier and interpolate EACH parameter set, then calculate average changes to care to achieve 90-90-90 (favouring this approach)
     - Throw it all in one messy plot and then identify frontier and look at changes (this is not intuitive and confusing)
 
+---
+
+#### Optimisation Thoughts
+
+- Optimisation yields thousands of results (due to implementing interventions), and this is repeated over our calibration parameter sets (10% of those, by default).
+
+- For each set of parameters, we can identify the cost-frontier; but, not all parameter sets allow us to achieve 90-90-90. How do we handle this?
+    - Do we just take a subset of parameter sets that allow us to achieve 90-90-90 through interventions?
+    - Additionally, many scenarios over shoot 90%, while some only just hit 90%
+    - If we aim to identify the parameters that allow us to achieve 'just above' 90% and just below.. thereby allowing us to interpolate the parameter set that will achieve 90-90-90. Do we do this independently for EACH 90? Or just for an aggregate? Perhaps focus on 0.9^3 = 0.729?
+    - Do we interpolate parameters? And then run a simulation to ascertain the impact on health outcomes and what changes in care that requires? (additional #'s linked to care etc.?)
+    - Or, do we interpolate the changes to care? and just estimate what they would be?
+    - Finally, repeat this process for ALL parameter sets and take an average?
+
 --- 
 
 ### Results in General
