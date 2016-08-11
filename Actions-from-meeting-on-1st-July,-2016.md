@@ -71,8 +71,11 @@
 - Optimisation valueBoxes need to just go up to 90% because they are illustrated an interpolated view of hitting each 90.
 
 - When running optimisation with multiple 'best-fitting' parameter sets. Should we:
-    - Calculate frontier and interpolate EACH parameter set, then calculate average changes to care to achieve 90-90-90 (favouring this approach)
-    - Throw it all in one messy plot and then identify frontier and look at changes (this is not intuitive and confusing)
+    - Calculate frontier and interpolate the changes required for EACH parameter set to achieve 90-90-90, well 0.9^3 as we need a singular target.
+    - Throw it all in one messy plot and then identify frontier and look at changes, blur beautifully with alpha channels (hide in a collapsed box)
+    - Illustrate average changes required to care and the cost of doing so to the user.
+
+**DONE**
 
 ---
 
