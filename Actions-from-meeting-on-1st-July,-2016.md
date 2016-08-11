@@ -91,11 +91,11 @@
     - Or, do we interpolate the changes to care? and just estimate what they would be?
     - Finally, repeat this process for ALL parameter sets and take an average?
 
-- What I have done:
-    - For each parameter set, test all interventions (two strengths), calculate the cost-frontier of cost vs. impact (makes for a pretty plot).
-    - For each parameter set, plot changes required in diagnosis vs. impact in terms of % viral suppression by 2020. Calculate frontier and interpolate to identify the changes required to achieve 73% viral suppression.
-    - Repeat for parameter sets and present an average
-    - Repeat for all indicators.
+- _What I have done:_
+    - _For each parameter set, test all interventions (two strengths), calculate the cost-frontier of cost vs. impact (makes for a pretty plot)._
+    - _For each parameter set, plot changes required in diagnosis vs. impact in terms of % viral suppression by 2020. Calculate frontier and interpolate to identify the changes required to achieve 73% viral suppression._
+    - _Repeat for parameter sets and present an average_
+    - _Repeat for all indicators._
 
 --- 
 
