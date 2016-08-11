@@ -17,7 +17,7 @@
     - Try all data GREEN
         - With all green, then fewer simulations will be accepted as total error will be larger.
 
-- Ensure that we are getting a better fit to data in Kenya, Tanzania and Zimbabwe (all countries really).
+- Ensure that we are getting a better fit to data in Kenya, Tanzania and Zimbabwe (all countries really). - **Done**
 
 - Consider moving to to a calibration method where we learn from experience (perhaps leave until end of checklist and then revisit)
     - Homebrew bayesian inference.
