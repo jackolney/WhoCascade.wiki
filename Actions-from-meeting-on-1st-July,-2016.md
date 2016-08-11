@@ -56,9 +56,9 @@
     - Or the best fitting set, PLUS a random selection of others
     - Need to have some method of assessing the uncertainty in our parameters during optimisation.
 
-- _Speed it up_
+- _Speed it up_ ... _it's fast enough_
 
-- Reduce number of 'strengths' to TWO:
+- Reduce number of 'strengths' to TWO: - **Done**
    - LIGHT & HEAVY.
    - Then interpolate to find the solution, as we only taking random samples of a parameter space.
 
