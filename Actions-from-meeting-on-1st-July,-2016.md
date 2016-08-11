@@ -115,8 +115,6 @@
 
 - Investigate linux server issues with generating LaTeX report
 
-- How should we handle CD4 distribution in 2015?
-    - Currently query Spectrum database to get value in 2015.
-    - For new countries or those without Spectrum projection files, do we just:
-        - Use the 2010 distribution? (they don't differ all that much)?? - **Currently using this approach in the absence of a distribution in 2015 from Spectrum**
-        - Ask the user to enter a distribution during 'setup'??
+- How should we handle CD4 distribution in 2015? - **Done**
+    - Currently query my database of Spectrum projections.
+    - The user is asked to either edit this distribution or enter a new one on the CD4-data entry page
