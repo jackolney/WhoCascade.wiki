@@ -41,7 +41,7 @@
 - Possible extension, allow countries on map to be 'edited' - **Done**
     - i.e. enable mission control buttons and present `MasterData`, allow it to be modified / added to.
     - Thereby allowing any country to manipulate preset values
-    - Might be useful to be viewing reference / source columns here?
+    - Might be useful to be viewing reference / source columns here? - **Done**
 
 --- 
 
@@ -113,7 +113,7 @@
     - Still have some questions around whether we apply a single weight for a source irregardless of the indicator? Or have a more detailed for each indicator & source suggest a weight?
     - Results slotted into data-entry section of model. Need to have further discussion around results and implications.
 
-- Investigate linux server issues with generating LaTeX report
+- Investigate linux server issues with generating LaTeX report - **Fixed**
 
 - How should we handle CD4 distribution in 2015? - **Done**
     - Currently query my database of Spectrum projections.
