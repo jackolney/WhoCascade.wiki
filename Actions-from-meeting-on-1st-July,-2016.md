@@ -118,3 +118,7 @@
 - How should we handle CD4 distribution in 2015? - **Done**
     - Currently query my database of Spectrum projections.
     - The user is asked to either edit this distribution or enter a new one on the CD4-data entry page
+
+--- 
+
+### Catch up with Jeff on 16/08/16
