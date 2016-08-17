@@ -142,3 +142,5 @@
     - In other words, the largest change being coloured red?
 
 7. Should we be using the 'top 10% of best fitting parameter sets' much earlier in the model for all projections?
+
+8. Difference between 'Case-based surveillance' and 'Programme data' in Brian's Traffic Light scheme
