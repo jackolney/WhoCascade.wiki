@@ -123,7 +123,6 @@
 
 ### Catch up with Jeff on 16/08/16
 
-
 1. Re: [calibration to KAIS 2012 PLHIV Diagnosed data in Kenya](https://github.com/jackolney/WhoCascade/issues/8).
     - Jeff suggested that for each simulated parameter set, I calculate 46.9% of the PLHIV estimate rather than using the exact estimate from Spectrum
     - Alternatively, if I can source the denominator from KAIS 2012, then that would likely be just as good
@@ -135,3 +134,6 @@
     - Need to have a solid response to countries when, for instance, we show large CI's around empirically quantified values (i.e. # on ART in Kenya).
 
 4. Update Spectrum estimates to using 2016 Projection files.
+
+5. What about two data points for a single year and indicator?
+    - Currently, model does not incorporate this, but it could.
