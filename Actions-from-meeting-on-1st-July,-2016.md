@@ -140,3 +140,5 @@
 
 6. Should the colours of the optimisation result valueBoxes be reversed?
     - In other words, the largest change being coloured red?
+
+7. Should we be using the 'top 10% of best fitting parameter sets' much earlier in the model for all projections?
