@@ -127,7 +127,7 @@
     - Jeff suggested that for each simulated parameter set, I calculate 46.9% of the PLHIV estimate rather than using the exact estimate from Spectrum
     - Alternatively, if I can source the denominator from KAIS 2012, then that would likely be just as good
 
-2. On the optimisation results page, instead of showing the 'additional cost of care per year', illustrate the 'business as usual' cost and then the 'cost with changes to care' so that a comparison can be made.
+2. On the optimisation results page, instead of showing the 'additional cost of care per year', illustrate the 'business as usual' cost and then the 'cost with changes to care' so that a comparison can be made. - **Done**
 
 3. Keen on reverting to using `optim()` throughout the model. Finding a single set of parameters that fits the data and is used for projections and optimisation.
     - Currently, the CI's are too large, even with large number of accepted parameter sets.
