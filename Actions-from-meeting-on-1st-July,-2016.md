@@ -137,3 +137,6 @@
 
 5. What about two data points for a single year and indicator?
     - Currently, model does not incorporate this, but it could.
+
+6. Should the colours of the optimisation result valueBoxes be reversed?
+    - In other words, the largest change being coloured red?
