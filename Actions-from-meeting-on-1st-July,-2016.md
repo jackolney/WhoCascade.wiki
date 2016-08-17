@@ -135,7 +135,7 @@
 
 4. Update Spectrum estimates to using 2016 Projection files.
 
-5. What about two data points for a single year and indicator?
+5. What about _two_ data points for a single year and indicator?
     - Currently, model does not incorporate this, but it could.
 
 6. Should the colours of the optimisation result valueBoxes be reversed?
