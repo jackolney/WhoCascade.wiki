@@ -58,6 +58,8 @@ i.e. `i = (w_1 * x_1) + (w_2 * x_2) / 2`
 
 Show the mean `i` across all parameter sets and then calculate and show the variance too.
 
+- Update all data to 2016 UNAIDS projection files.
+
 ---
 
 - Email DLB and Txema to ask that we would like an afternoon on the model.
