@@ -5,7 +5,7 @@
 
 ### Calibration
 
-- Ensure that 'calib detail' shows only the selected runs and not ALL runs.
+- Ensure that 'calib detail' shows only the selected runs and not ALL runs. - **Done**
 
 - Test simulation with one value i.e. # on ART is GREEN and all others RED
     - Should see the model zero in on the green value
