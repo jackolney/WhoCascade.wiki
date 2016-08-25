@@ -1,1 +1,53 @@
-Hello
+### Model Data Entry
+
+- Save 'MasterDataSet' locally as `.RData` file - [see here](http://shiny.rstudio.com/gallery/file-download.html)
+- Open a previously saved 'MasterDataSet.RData' file - [see here](http://shiny.rstudio.com/gallery/file-upload.html)
+
+### Calibration
+
+- Ensure that 'calib detail' shows only the selected runs and not ALL runs.
+
+- Test simulation with one value i.e. # on ART is GREEN and all others RED
+    - Should see the model zero in on the green value
+
+### Projection
+
+- Expand x-axis labels in 90-90-90 figure
+
+### Optimisation
+
+- Should be picking 10% of parameter sets RANDOMLY.
+
+- In 'intervention detail' ensure that parameters are labelled as MAX
+
+- If there is a NEGATIVE value, just say ZERO
+
+- We want to be showing the **mean and variance (95% CI)**
+
+### Interpolation
+
+1. Use the cost vs. impact (VS) figure as our objective function, and identify the frontier along it.
+
+2. Then for the two simulations that our target 73% value lies between, infer the result at follows:
+
+    - Take a weighted average of the distance between the two points for each _output_:
+
+i.e. `i = (w_1 * x_1) + (w_2 * x_2) / 2`
+
+`i` = weighted average of the two points
+`w_1` = proportional weight of lower inferred point
+`w_2` = proportional weight of upper inferred point 
+
+`x_1` = output of lower point
+`x_2` = output of upper point
+
+`w_1 = (t_x - t_1) / t`
+`w_2 = (t_2 - t_x) / t`
+
+`t` = total distance between two points
+`t_1` = point one
+`t_2` = point two
+`t_x` = inferred point
+
+
+`t` = total distance between `t_1` and `t_2`
