@@ -1,7 +1,7 @@
 ### Model Data Entry
 
-- Save 'MasterDataSet' locally as `.RData` file - [see here](http://shiny.rstudio.com/gallery/file-download.html)
-- Open a previously saved 'MasterDataSet.RData' file - [see here](http://shiny.rstudio.com/gallery/file-upload.html)
+- Save 'MasterDataSet' locally as `.RData` file - [see here](http://shiny.rstudio.com/gallery/file-download.html) - **Done**
+- Open a previously saved 'MasterDataSet.RData' file - [see here](http://shiny.rstudio.com/gallery/file-upload.html) - **Done**
 
 ### Calibration
 
