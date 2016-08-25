@@ -60,7 +60,7 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
 
 ---
 
-– Email DLB and Txema to ask that we would like an afternoon on the model.
+- Email DLB and Txema to ask that we would like an afternoon on the model.
     - Suggest a call in which I can demo the latest version and get their thoughts.
     - Perhaps a training session for 'implementers' at the meeting
 
