@@ -53,3 +53,11 @@ i.e. `i = (w_1 * x_1) + (w_2 * x_2) / 2`
 `t` = total distance between `t_1` and `t_2`
 
 Show the mean `i` across all parameter sets and then calculate and show the variance too.
+
+---
+
+– Email DLB and Txema to ask that we would like an afternoon on the model.
+    - Suggest a call in which I can demo the latest version and get their thoughts.
+    - Perhaps a training session for 'implementers' at the meeting
+
+- Respond to Helen King, moving to Writing up phase - do I need to bare the £200 fee!?
