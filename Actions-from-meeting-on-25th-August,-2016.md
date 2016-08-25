@@ -10,6 +10,9 @@
 - Test simulation with one value i.e. # on ART is GREEN and all others RED
     - Should see the model zero in on the green value
 
+_reach here by end of day 25th August, 2016_
+--- 
+
 ### Projection
 
 - Expand x-axis labels in 90-90-90 figure
