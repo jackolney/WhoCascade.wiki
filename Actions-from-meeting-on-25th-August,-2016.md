@@ -51,3 +51,5 @@ i.e. `i = (w_1 * x_1) + (w_2 * x_2) / 2`
 
 
 `t` = total distance between `t_1` and `t_2`
+
+Show the mean `i` across all parameter sets and then calculate and show the variance too.
