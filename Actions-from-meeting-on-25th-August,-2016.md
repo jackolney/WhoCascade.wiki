@@ -60,6 +60,8 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
 
 - Update all data to 2016 UNAIDS projection files.
 
+- Can we develop a figure for the thesis out of ALL results of ALL simulations in optimisation? Like a big grid type figure?
+
 ---
 
 - Email DLB and Txema to ask that we would like an afternoon on the model.
