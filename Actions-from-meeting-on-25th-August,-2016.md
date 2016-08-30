@@ -16,21 +16,21 @@ _reach here by end of day 25th August, 2016_
 
 ### Projection
 
-- Expand x-axis labels in 90-90-90 figure
+- Expand x-axis labels in 90-90-90 figure - **Done**
 
 ### Optimisation
 
-- Should be picking 10% of parameter sets RANDOMLY.
+- Should be picking 10% of parameter sets RANDOMLY. - **Done**
 
-- In 'intervention detail' ensure that parameters are labelled as MAX
+- In 'intervention detail' ensure that parameters are labelled as MAX - **Done**
 
-- If there is a NEGATIVE value, just say ZERO
+- If there is a NEGATIVE value, just say ZERO - **Done**
 
-- We want to be showing the **mean and variance (95% CI)**
+- We want to be showing the **mean and variance (95% CI)** - **Done**
 
 ### Interpolation
 
-1. Use the cost vs. impact (VS) figure as our objective function, and identify the frontier along it.
+1. Use the cost vs. impact (VS) figure as our objective function, and identify the frontier along it. - **Done**
 
 2. Then for the two simulations that our target 73% value lies between, infer the result at follows:
 
@@ -62,9 +62,11 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
 
 - Can we develop a figure for the thesis out of ALL results of ALL simulations in optimisation? Like a big grid type figure?
 
+**DONE**
+
 ---
 
-- Email DLB and Txema to ask that we would like an afternoon on the model.
+- Email DLB and Txema to ask that we would like an afternoon on the model. - **Done**
     - Suggest a call in which I can demo the latest version and get their thoughts.
     - Perhaps a training session for 'implementers' at the meeting
 
