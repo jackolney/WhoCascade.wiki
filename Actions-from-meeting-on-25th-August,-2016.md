@@ -76,3 +76,7 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
 
 - Why do values for Zimbabwe simulation not sum to give 81% on ART by 2020? (0.9^2)
     - Interpolation aims to achieve 73% suppression by 2020. We only aim to hit one target. Identifying a strategy to achieve _all three_ targets is tricky!?
+
+---
+
+Fix Nigeria. Figure out what is prohibiting the fit.
