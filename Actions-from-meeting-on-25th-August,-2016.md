@@ -72,11 +72,21 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
 
 ---
 
-# Comments from Jeff 26/09/16
+## Comments from Jeff 26/09/16
 
 - Why do values for Zimbabwe simulation not sum to give 81% on ART by 2020? (0.9^2)
     - Interpolation aims to achieve 73% suppression by 2020. We only aim to hit one target. Identifying a strategy to achieve _all three_ targets is tricky!?
 
 ---
 
-Fix Nigeria. Figure out what is prohibiting the fit.
+# Changes - 27/09/16
+
+- Send documents on Model to Soraya (model and model doc)
+
+- Update final cascade figure
+    - Illustrate errors (95% CI?), rather than stacking bars with low alpha
+
+-  Fix Nigeria. 
+    - Figure out what is causing a bad fit.
+    - How can we hack it to make it work?
+    - Is it mortality? Is it constant diagnosis? What?
