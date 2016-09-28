@@ -86,6 +86,9 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
 - Update final cascade figure
     - Illustrate errors (95% CI?), rather than stacking bars with low alpha
 
+- UI Update on optimisation
+    - Add `+` to changes and change colours
+
 -  Fix Nigeria. 
     - Figure out what is causing a bad fit.
     - How can we hack it to make it work?
