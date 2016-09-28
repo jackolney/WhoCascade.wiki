@@ -90,3 +90,6 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
     - Figure out what is causing a bad fit.
     - How can we hack it to make it work?
     - Is it mortality? Is it constant diagnosis? What?
+    - Perhaps add some 'under the cover' switches for hacking calibrations a bit more
+
+- Add an `optim` calibration route that replaces the approximate Bayesian thing.
