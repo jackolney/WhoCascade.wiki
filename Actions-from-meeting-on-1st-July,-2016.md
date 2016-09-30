@@ -135,14 +135,17 @@ _My thoughts are that if we let the model calculate 49% of PLHIV for each draw o
     - Currently, the CI's are too large, even with large number of accepted parameter sets.
     - Need to have a solid response to countries when, for instance, we show large CI's around empirically quantified values (i.e. # on ART in Kenya).
 
-4. Update Spectrum estimates to using 2016 Projection files.
+4. Update Spectrum estimates to using 2016 Projection files. - **Done**
 
 5. What about _two_ data points for a single year and indicator?
     - Currently, model does not incorporate this, but it could.
+    - Place on list for future changes?
 
-6. Should the colours of the optimisation result valueBoxes be reversed?
+6. Should the colours of the optimisation result valueBoxes be reversed? - **Done**
     - In other words, the largest change being coloured red?
+    - All the same colour now
 
-7. Should we be using the 'top 10% of best fitting parameter sets' much earlier in the model for all projections?
+7. Should we be using the 'top 10% of best fitting parameter sets' much earlier in the model for all projections? - **Done**
+    - Now just randomly picking 10% of runs for optimisation
 
-8. Difference between 'Case-based surveillance' and 'Programme data' in Brian's Traffic Light scheme - _Catching up with Brian at the beginning of September_
+8. Difference between 'Case-based surveillance' and 'Programme data' in Brian's Traffic Light scheme - _Will be asking Brian next week_
