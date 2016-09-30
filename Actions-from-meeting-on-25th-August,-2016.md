@@ -83,10 +83,10 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
 
 - Send documents on Model to Soraya (model and model doc)
 
-- Update final cascade figure
+- Update final cascade figure - **Done**
     - Illustrate errors (95% CI?), rather than stacking bars with low alpha
 
-- UI Update on optimisation
+- UI Update on optimisation - **Done**
     - Add `+` to changes and change colours
 
 -  Fix Nigeria. - **[SEE HERE](https://github.com/jackolney/WhoCascade/issues/14)**
