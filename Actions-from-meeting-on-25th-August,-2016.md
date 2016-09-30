@@ -89,7 +89,7 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
 - UI Update on optimisation
     - Add `+` to changes and change colours
 
--  Fix Nigeria. 
+-  Fix Nigeria. - **[SEE HERE](https://github.com/jackolney/WhoCascade/issues/14)**
     - Figure out what is causing a bad fit.
     - How can we hack it to make it work?
     - Is it mortality? Is it constant diagnosis? What?
