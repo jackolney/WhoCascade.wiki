@@ -113,3 +113,7 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
     - Come up with proposal for handingjng this, re: Nick Menzies Lancet Global Health paper with Jeff...
 
 - optimisation figure over time
+
+- Calibration to Nigeria.
+    - Issue with calibration method, because of the random start points, and the disparity between PLHIV and PLHIV Diagnosed, we end up with many simulations that start with many more than 1M people diagnosed, and this causes issues.
+    - Reverting to an `optim()` calibration method will fix this issue, for sure.
