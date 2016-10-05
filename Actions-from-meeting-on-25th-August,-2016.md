@@ -100,3 +100,7 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
 - Allow 'gaps' in cascade data-review figure - **Done**
 
 - Download Excel spreadsheet of figures - **Done**
+
+---
+
+- Switch ART retention and Adhernece bars
