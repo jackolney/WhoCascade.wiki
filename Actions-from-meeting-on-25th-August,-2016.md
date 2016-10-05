@@ -103,4 +103,10 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
 
 ---
 
-- Switch ART retention and Adhernece bars
+# Changes from 5th October 2016
+
+- Switch ART retention and Adhernece bars around
+
+- Testing to # of people diagnosed
+
+- make some assumption regarding positive testing yield, because of the cost testing HIV-negative individuals
