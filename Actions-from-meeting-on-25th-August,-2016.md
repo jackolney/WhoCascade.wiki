@@ -109,4 +109,7 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
 
 - Testing to # of people diagnosed
 
-- make some assumption regarding positive testing yield, because of the cost testing HIV-negative individuals
+- Make some assumption regarding positive testing yield, because of the cost testing HIV-negative individuals
+    - Come up with proposal for handingjng this, re: Nick Menzies Lancet Global Health paper with Jeff...
+
+- 
