@@ -96,3 +96,7 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
     - Perhaps add some 'under the cover' switches for hacking calibrations a bit more
 
 - Add an `optim` calibration route that replaces the approximate Bayesian thing. - **Created a 'project' in GH to handle these requests**
+
+- Allow 'gaps' in cascade data-review figure - **Done**
+
+- Download Excel spreadsheet of figures - **Done**
