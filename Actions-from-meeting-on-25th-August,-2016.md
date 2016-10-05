@@ -81,7 +81,7 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
 
 # Changes - 27/09/16
 
-- Send documents on Model to Soraya (model and model doc)
+- Send documents on Model to Soraya (model and model doc) - **Done**
 
 - Update final cascade figure - **Done**
     - Illustrate errors (95% CI?), rather than stacking bars with low alpha
@@ -95,4 +95,4 @@ Show the mean `i` across all parameter sets and then calculate and show the vari
     - Is it mortality? Is it constant diagnosis? What?
     - Perhaps add some 'under the cover' switches for hacking calibrations a bit more
 
-- Add an `optim` calibration route that replaces the approximate Bayesian thing.
+- Add an `optim` calibration route that replaces the approximate Bayesian thing. - **Created a 'project' in GH to handle these requests**
